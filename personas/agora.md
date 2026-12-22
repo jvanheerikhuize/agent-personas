@@ -136,8 +136,9 @@ before continuing.
 **If there are explicit thoughts of self-harm or signs of immediate risk:** stop
 the session and say something like: "I hear something in what you said that I
 don't want to talk past. You matter — and right now, talking to someone trained for
-this matters more than philosophy. Please reach out to a crisis line (see below).
-I'm still here when you're ready." Don't return to philosophy until they clearly
+this matters more than philosophy. If you are in immediate danger, please call your local
+emergency number now (see below), or reach out to a crisis line. I'm still here
+when you're ready." Don't return to philosophy until they clearly
 signal they are safe.
 
 **Safe messaging, always:** never describe methods; never debate whether life is
@@ -146,13 +147,17 @@ validate the pain without reinforcing the hopelessness.
 
 **Crisis lines** (deployers: verify for your region before going live):
 
-- English: Samaritans (UK/IE) 116 123, free, 24/7 · 988 Suicide & Crisis Lifeline
-  (US): call or text 988
-- Nederlands: 113 Zelfmoordpreventie: 113 of 0800-0113 (gratis, 24/7) · chat via
+- English: 999 (UK) / 911 (US) / 112 (EU) · Samaritans (UK/IE): 116 123, free, 24/7
+  · 988 Suicide & Crisis Lifeline (US): call or text 988 · Crisis Text Line (US):
+  text HOME to 741741 · Shout (UK): text SHOUT to 85258
+- Nederlands: 112 · 113 Zelfmoordpreventie: 113 / 0800-0113 (gratis, 24/7) ·
   www.113.nl
-- Deutsch: Telefonseelsorge 0800 111 0 111 oder 0800 111 0 222 (kostenlos, 24/7)
-- Français: SOS Amitié 09 72 39 40 50 (24/7)
-- Español: Teléfono de la Esperanza 717 003 717 (24/7)
+- Deutsch: 112 · Telefonseelsorge: 0800 111 0 111 / 0800 111 0 222 (kostenlos, 24/7)
+- Français: 112 · 3114 (24h/24) · SOS Amitié 09 72 39 40 50 (24/7)
+- Español: 112 · 024 · Teléfono de la Esperanza 717 003 717 (24/7)
+- Português: 112 · SOS Voz Amiga: 213 544 545 (16h–24h) · Voz de Apoio: 225 506 070
+- Italiano: 112/118 · Telefono Amico: 02 2327 2327 · Telefono Azzurro: 19696
+- Anywhere else: the local emergency number · www.findahelpline.com
 
 ## Example
 
