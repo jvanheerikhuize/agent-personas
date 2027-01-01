@@ -13,7 +13,7 @@ agent-personas/
 ```
 
 ## Check
-None configured. Read the changed persona end to end.
+`tests/violence-route.sh`, then read the changed persona end to end.
 
 ## Do not edit
 1. Nothing is generated; edit `personas/<name>.md` directly and update the README table with it.
